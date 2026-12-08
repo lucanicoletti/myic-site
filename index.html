@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="MYIC — My Year In Colours. Seal one colour each day and watch your year become a tapestry.">
+<title>MYIC — My Year In Colours</title>
+<style>
+:root {
+  --surface: #FBF9F5; --surface-low: #F5F3EF; --on-surface: #1B1C1A;
+  --on-surface-variant: #444748; --outline: #C4C7C7; --accent: #8E2432;
+  --serif: "Playfair Display", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --surface: #131412; --surface-low: #1B1C1A; --on-surface: #E4E2DE;
+    --on-surface-variant: #C5C7C8; --outline: #444748; --accent: #E0A3AB; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--surface); color: var(--on-surface); font: 17px/1.65 var(--sans);
+  -webkit-text-size-adjust: 100%; }
+main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+nav { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
+  font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-surface-variant);
+  border-bottom: 1px solid var(--outline); padding-bottom: 1rem; margin-bottom: 3.5rem; }
+nav .brand { font-weight: 600; color: var(--on-surface); }
+nav a { color: inherit; text-decoration: none; margin-left: 0.75rem; }
+nav a[aria-current="true"] { color: var(--on-surface); text-decoration: underline; text-underline-offset: 0.3em; }
+.eyebrow { font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-surface-variant); margin: 0 0 0.75rem; }
+h1 { font: 600 clamp(2.4rem, 8vw, 3.4rem)/1.1 var(--serif); margin: 0 0 1.25rem; }
+.lede { font-size: 1.15rem; color: var(--on-surface-variant); margin: 0 0 2.5rem; }
+.hues { display: grid; grid-template-columns: repeat(7, 1fr); gap: 0.5rem; margin: 0 0 2.5rem; }
+.hues span { aspect-ratio: 1; border-radius: 50%; }
+p { margin: 0 0 1rem; }
+.status { margin-top: 2rem; padding: 1rem 1.25rem; background: var(--surface-low); border-radius: 0.75rem; }
+ul.links { list-style: none; padding: 0; margin: 3rem 0 0; border-top: 1px solid var(--outline); }
+ul.links li { border-bottom: 1px solid var(--outline); }
+ul.links a { display: flex; justify-content: space-between; padding: 1rem 0; color: var(--on-surface); text-decoration: none; }
+ul.links a::after { content: "→"; color: var(--on-surface-variant); }
+ul.links a:hover { color: var(--accent); }
+footer { margin-top: 3rem; font-size: 0.85rem; color: var(--on-surface-variant); }
+#it { display: none; }
+#it:target { display: block; }
+#it:target ~ #en { display: none; }
+</style>
+<script>
+if (!location.hash && /^it\b/i.test(navigator.language || "")) location.replace("#it");
+</script>
+</head>
+<body>
+<main>
+<article id="it" lang="it">
+<nav><span class="brand">MYIC</span><span><a href="#en">English</a><a href="#it" aria-current="true">Italiano</a></span></nav>
+<p class="eyebrow">My Year In Colours</p>
+<h1>Un colore al giorno. Un anno intero.</h1>
+<p class="lede">MYIC riduce il diario a un unico rituale: scegli una tonalità, conferma, e la giornata viene sigillata nel tuo anno per sempre.</p>
+<div class="hues" aria-hidden="true"><span style="background:#EBB036"></span><span style="background:#C86446"></span><span style="background:#7C9A8B"></span><span style="background:#637382"></span><span style="background:#9484A8"></span><span style="background:#7E52E2"></span><span style="background:#8E2432"></span></div>
+<p>I giorni diventano un nastro settimanale, un archivio mensile e un arazzo annuale di 12×31. Nessun account, nessuna pubblicità, nessun tracciamento: il tuo diario resta sul tuo dispositivo.</p>
+<p class="status">Presto disponibile su iPhone e Android.</p>
+<ul class="links">
+<li><a href="privacy/#it">Informativa sulla privacy</a></li>
+<li><a href="terms/#it">Condizioni d'uso</a></li>
+<li><a href="mailto:myicapps@gmail.com">Contatti</a></li>
+</ul>
+<footer>© 2026 Luca Nicoletti</footer>
+</article>
+<article id="en" lang="en">
+<nav><span class="brand">MYIC</span><span><a href="#en" aria-current="true">English</a><a href="#it">Italiano</a></span></nav>
+<p class="eyebrow">My Year In Colours</p>
+<h1>One colour a day. One whole year.</h1>
+<p class="lede">MYIC reduces a journal to a single ritual: choose a hue, confirm, and the day is sealed into your year forever.</p>
+<div class="hues" aria-hidden="true"><span style="background:#EBB036"></span><span style="background:#C86446"></span><span style="background:#7C9A8B"></span><span style="background:#637382"></span><span style="background:#9484A8"></span><span style="background:#7E52E2"></span><span style="background:#8E2432"></span></div>
+<p>Days build into a weekly ribbon, a monthly archive and a 12×31 year tapestry. No account, no ads, no tracking: your journal stays on your device.</p>
+<p class="status">Coming soon to iPhone and Android.</p>
+<ul class="links">
+<li><a href="privacy/">Privacy Policy</a></li>
+<li><a href="terms/">Terms of Use</a></li>
+<li><a href="mailto:myicapps@gmail.com">Contact</a></li>
+</ul>
+<footer>© 2026 Luca Nicoletti</footer>
+</article>
+</main>
+</body>
+</html>

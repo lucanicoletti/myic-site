@@ -23,7 +23,7 @@ main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
 nav { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem;
   font-size: 0.8rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--on-surface-variant);
   border-bottom: 1px solid var(--outline); padding-bottom: 1rem; margin-bottom: 2.5rem; }
-nav .brand { font-weight: 600; color: var(--on-surface); }
+nav .brand { font-weight: 600; color: var(--on-surface); margin-left: 0; }
 nav a { color: inherit; text-decoration: none; margin-left: 0.75rem; }
 nav a[aria-current="true"] { color: var(--on-surface); text-decoration: underline; text-underline-offset: 0.3em; }
 h1 { font: 600 2.2rem/1.2 var(--serif); margin: 0 0 0.75rem; }
@@ -47,7 +47,7 @@ if (!location.hash && /^it\b/i.test(navigator.language || "")) location.replace(
 <body>
 <main>
 <article id="it" lang="it">
-<nav><span class="brand">MYIC</span><span><a href="#en">English</a><a href="#it" aria-current="true">Italiano</a></span></nav>
+<nav><a class="brand" href="../">MYIC</a><span><a href="#en">English</a><a href="#it" aria-current="true">Italiano</a></span></nav>
 <h1>MYIC — Informativa sulla privacy</h1>
 <p><strong>Ultimo aggiornamento: 8 dicembre 2026</strong></p>
 <p>Questa informativa spiega come MYIC — My Year In Colours ("MYIC", "l'app") tratta le tue informazioni su iPhone e Android.</p>
@@ -87,7 +87,7 @@ if (!location.hash && /^it\b/i.test(navigator.language || "")) location.replace(
 <footer><a href="../terms/#it">Condizioni d&#x27;uso</a></footer>
 </article>
 <article id="en" lang="en">
-<nav><span class="brand">MYIC</span><span><a href="#en" aria-current="true">English</a><a href="#it">Italiano</a></span></nav>
+<nav><a class="brand" href="../">MYIC</a><span><a href="#en" aria-current="true">English</a><a href="#it">Italiano</a></span></nav>
 <h1>MYIC — Privacy Policy</h1>
 <p><strong>Last updated: 8 December 2026</strong></p>
 <p>This Privacy Policy explains how MYIC — My Year In Colours ("MYIC", "the app") handles your information on iPhone and Android.</p>
